@@ -1,4 +1,0 @@
-<h1>SQL KOMENNOT JA YHTEYDET</<h1>
-
-
-
