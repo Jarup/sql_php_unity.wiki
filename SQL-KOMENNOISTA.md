@@ -22,9 +22,9 @@ poistaa kaikki taulukon tiedot
 DROP TABLE table_name;
 
 Valitsee taulukon tiedot
-´´´SQL
+"""SQL
 SELECT column1,column2 FROM table_name;
-´´´
+"""
 Miten päivitetään taulukon tietoja scriptillä:
 
 UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename'; 
