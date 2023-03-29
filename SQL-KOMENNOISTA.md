@@ -1,0 +1,43 @@
+<h1>SQL KOMENNOT JA YHTEYDET</<h1>
+
+<h2>Pääavain ja Viiteavain</h2>
+
+Foreign key
+
+viiteavainta=foreign keyta käytetään kun halutaan linkittää kaksi taulukkoa yhteen.
+jos foreign key tyyppisestä taulukosta löytyy tietoa, tarkoittaa se myös sitä
+että taulukko jossa viitattiin foreign key tyyppiseen taulukkoon löytyy tiedot myös ensimmäisestä parent taulukosta.
+Foreign key estää vääränlaisen tiedon tallentamisen sql tietokannassa.
+
+Primary key=pääavain jolla viitataan uniikkiin arvoon, tarkoittaa siis että
+tätä arvoa ei voi olla kahta samanlaista.
+
+Esimerkki:
+
+
+
+poistaa kaikki taulukon tiedot
+
+
+DROP TABLE table_name;
+
+Valitsee taulukon tiedot
+'''
+SELECT column1,column2 FROM table_name;
+'''
+Miten päivitetään taulukon tietoja scriptillä:
+
+UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename'; 
+
+- UPDATE 'Taulukon nimi'
+- SET 'sarakkeennimi'
+Tämän jälkeen kirjoitetaan oikeanlaisessa muodossa data tyypille tieto jonka jälkeen valitaan WHERE komennolla taulukon nimi
+
+Miten valitaan tiettyjä tietoja tietokannasta
+
+SELECT * FROM 'player_info' ORDER BY 'email';
+
+
+Sanitazation
+to protect data developer need to filter out characters like "" and ''
+remove all special characters
