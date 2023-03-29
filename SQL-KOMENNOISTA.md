@@ -38,6 +38,3 @@ Miten valitaan tiettyjä tietoja tietokannasta
 SELECT * FROM 'player_info' ORDER BY 'email';
 ~~~~
 
-Sanitazation
-to protect data developer need to filter out characters like "" and ''
-remove all special characters
