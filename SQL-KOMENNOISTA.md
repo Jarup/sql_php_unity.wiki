@@ -26,9 +26,9 @@ Valitsee taulukon tiedot
 SELECT column1,column2 FROM table_name;
 ~~~~
 Miten päivitetään taulukon tietoja scriptillä:
-
+~~~~Sql
 UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename'; 
-
+~~~~
 - UPDATE 'Taulukon nimi'
 - SET 'sarakkeennimi'
 Tämän jälkeen kirjoitetaan oikeanlaisessa muodossa data tyypille tieto jonka jälkeen valitaan WHERE komennolla taulukon nimi
