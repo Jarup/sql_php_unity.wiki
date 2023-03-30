@@ -12,14 +12,14 @@ Foreign key estää vääränlaisen tiedon tallentamisen sql tietokannassa.
 Primary key=pääavain jolla viitataan uniikkiin arvoon, tarkoittaa siis että
 tätä arvoa ei voi olla kahta samanlaista.
 
-Esimerkki:
+Esimerkki: scriptin lopussa luodaan FOREI
 ~~~~sql
 CREATE TABLE users (
 username VARCHAR(30) PRIMARY KEY NOT NULL,
 password VARCHAR(255) /* max raja hashaus algoritmin takia */
 email VARCHAR(30) NOT NULL,
 user_id VARCHAR(255),
-FOREIGN KEY (user_id) REFERENCES user_info(user_id)
+user_id FOREIGN KEY REFERENCES user_info(user_id)
 );
 ~~~~
 
