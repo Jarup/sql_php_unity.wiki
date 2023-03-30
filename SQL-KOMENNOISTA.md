@@ -13,9 +13,15 @@ Primary key=pääavain jolla viitataan uniikkiin arvoon, tarkoittaa siis että
 tätä arvoa ei voi olla kahta samanlaista.
 
 Esimerkki:
-
-
-
+~~~~Sql
+CREATE TABLE student (
+username VARCHAR(30) PRIMARY KEY NOT NULL,
+password VARCHAR(255) /* max raja hashaus algoritmin takia */
+email VARCHAR(30) NOT NULL,
+user_id VARCHAR(255),
+FOREIGN KEY (user_id) REFERENCES user_info(user_id)
+);
+~~~~Sql
 
 poistaa kaikki taulukon tiedot
 
@@ -51,4 +57,6 @@ FROM users
 INNER JOIN user_info
 ON user_info.user_id = user_info.user_info;
 ~~~~
+
+
 
