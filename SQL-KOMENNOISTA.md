@@ -11,8 +11,10 @@ Foreign key estää vääränlaisen tiedon tallentamisen sql tietokannassa.
 
 Primary key=pääavain jolla viitataan uniikkiin arvoon, tarkoittaa siis että
 tätä arvoa ei voi olla kahta samanlaista.
+Se ei saa olla myöskään tyhjä taulukkoon tietoja syöttäessä siis NULL.
 
-Esimerkki: scriptin lopussa luodaan FOREI
+Esimerkki: scriptin lopussa luodaan FOREIGN KEY avain user_id:lle jonka jälkeen kerrotaan sen viittaavan user_infossa user_id:seen.
+user_info pitää olla olemassa ennen taulukon tekoa jossa viiteavain on.
 ~~~~sql
 CREATE TABLE users (
 username VARCHAR(30) PRIMARY KEY NOT NULL,
