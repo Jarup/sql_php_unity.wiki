@@ -23,10 +23,6 @@ FOREIGN KEY (user_id) REFERENCES user_info(user_id)
 );
 ~~~~
 
-poistaa kaikki taulukon tiedot
-
-
-DROP TABLE table_name;
 
 Valitsee taulukon tiedot
 ~~~~sql
@@ -59,4 +55,7 @@ ON user_info.user_id = user_info.user_info;
 ~~~~
 
 
-
+poistaa koko taulukon
+~~~~sql
+DROP TABLE table_name;
+~~~~
