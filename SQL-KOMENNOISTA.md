@@ -28,15 +28,12 @@ Valitsee taulukon tiedot
 ~~~~sql
 SELECT column1,column2 FROM table_name;
 ~~~~
-Miten päivitetään taulukon tietoja scriptillä
-
+Miten päivitetään taulukon tietoja 
+~~~~sql
 UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename'; 
 ~~~~
-- UPDATE 'Taulukon nimi'
-- SET 'sarakkeennimi'
-Tämän jälkeen kirjoitetaan oikeanlaisessa muodossa data tyypille tieto jonka jälkeen valitaan WHERE komennolla taulukon nimi
 
-Tietojen tuominen tietyssä järjestyksessä. Tiedot tuodaan aakkosjärjestyksessä tai suuruus järjestyksessä.
+Tietojen tuominen tietyssä järjestyksessä. Tiedot tuodaan aakkosjärjestyksessä tai suuruus järjestyksessä ORDER BY komennolla.
 ~~~~sql
 SELECT * FROM 'player_info' ORDER BY 'email';
 ~~~~
@@ -59,3 +56,11 @@ poistaa koko taulukon
 ~~~~sql
 DROP TABLE table_name;
 ~~~~
+
+poistaa taulukon tiedot
+
+~~~~sql
+TRUNCATE TABLE table_name;
+~~~~sql
+
+samat funktiot löytyvät myös phpadminista suoraan.
