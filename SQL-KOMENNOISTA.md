@@ -41,7 +41,7 @@ UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename';
 Tämän jälkeen kirjoitetaan oikeanlaisessa muodossa data tyypille tieto jonka jälkeen valitaan WHERE komennolla taulukon nimi
 
 Tietojen tuominen tietyssä järjestyksessä. Tiedot tuodaan aakkosjärjestyksessä tai suuruus järjestyksessä.
-~~~~Sql
+~~~~sql
 SELECT * FROM 'player_info' ORDER BY 'email';
 ~~~~
 
