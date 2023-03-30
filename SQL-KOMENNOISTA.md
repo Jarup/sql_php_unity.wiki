@@ -61,6 +61,6 @@ poistaa taulukon tiedot
 
 ~~~~sql
 TRUNCATE TABLE table_name;
-~~~~sql
+~~~~
 
 samat funktiot löytyvät myös phpadminista suoraan.
