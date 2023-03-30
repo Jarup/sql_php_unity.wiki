@@ -28,7 +28,7 @@ Valitsee taulukon tiedot
 ~~~~sql
 SELECT column1,column2 FROM table_name;
 ~~~~
-Miten päivitetään taulukon tietoja 
+Miten päivitetään taulukon olemassa olevia tietoja
 ~~~~sql
 UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename'; 
 ~~~~
