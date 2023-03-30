@@ -16,6 +16,7 @@ Esimerkki:
 
 
 
+
 poistaa kaikki taulukon tiedot
 
 
@@ -36,5 +37,12 @@ Tämän jälkeen kirjoitetaan oikeanlaisessa muodossa data tyypille tieto jonka 
 Miten valitaan tiettyjä tietoja tietokannasta
 ~~~~Sql
 SELECT * FROM 'player_info' ORDER BY 'email';
+~~~~
+
+~~~~Sql
+SELECT users.user_id
+FROM users
+INNER JOIN user_info
+ON user_info.user_id = user_info.user_info;
 ~~~~
 
