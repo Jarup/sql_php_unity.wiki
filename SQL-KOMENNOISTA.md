@@ -51,7 +51,7 @@ INNER JOIN
 Linkitetään taulukon sarakkeen tiedot.
 Jos tieto on sama kuin toisessa taulussa niin scripti on tällöin onnistunut ja tiedot näytetään ruudulla.
 
-~~~~Sql
+~~~~sql
 SELECT users.user_id
 FROM users
 INNER JOIN user_info
