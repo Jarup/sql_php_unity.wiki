@@ -1,4 +1,4 @@
-<h1>SQL KOMENNOT JA YHTEYDET</<h1>
+<h1>SQL KOMENNOT</<h1>
 
 <h2>Pääavain ja Viiteavain</h2>
 
