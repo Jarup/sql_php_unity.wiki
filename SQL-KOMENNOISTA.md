@@ -13,15 +13,15 @@ Primary key=pääavain jolla viitataan uniikkiin arvoon, tarkoittaa siis että
 tätä arvoa ei voi olla kahta samanlaista.
 
 Esimerkki:
-~~~~Sql
-CREATE TABLE student (
+~~~~sql
+CREATE TABLE users (
 username VARCHAR(30) PRIMARY KEY NOT NULL,
 password VARCHAR(255) /* max raja hashaus algoritmin takia */
 email VARCHAR(30) NOT NULL,
 user_id VARCHAR(255),
 FOREIGN KEY (user_id) REFERENCES user_info(user_id)
 );
-~~~~Sql
+~~~~
 
 poistaa kaikki taulukon tiedot
 
@@ -29,11 +29,11 @@ poistaa kaikki taulukon tiedot
 DROP TABLE table_name;
 
 Valitsee taulukon tiedot
-~~~~Sql
+~~~~sql
 SELECT column1,column2 FROM table_name;
 ~~~~
-Miten päivitetään taulukon tietoja scriptillä:
-~~~~Sql
+Miten päivitetään taulukon tietoja scriptillä
+
 UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename'; 
 ~~~~
 - UPDATE 'Taulukon nimi'
