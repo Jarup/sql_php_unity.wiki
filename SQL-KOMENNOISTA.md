@@ -39,6 +39,12 @@ Miten valitaan tiettyjä tietoja tietokannasta
 SELECT * FROM 'player_info' ORDER BY 'email';
 ~~~~
 
+
+INNER JOIN
+
+Linkitetään taulukon sarakkeen tiedot.
+Jos tieto on sama kuin toisessa taulussa niin scripti on tällöin onnistunut ja tiedot näytetään ruudulla.
+
 ~~~~Sql
 SELECT users.user_id
 FROM users
