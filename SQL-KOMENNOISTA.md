@@ -40,7 +40,7 @@ UPDATE 'tablename' SET 'columnname' = 'example_username555' WHERE 'tablename';
 - SET 'sarakkeennimi'
 Tämän jälkeen kirjoitetaan oikeanlaisessa muodossa data tyypille tieto jonka jälkeen valitaan WHERE komennolla taulukon nimi
 
-Miten valitaan tiettyjä tietoja tietokannasta
+Tietojen tuominen tietyssä järjestyksessä. Tiedot tuodaan aakkosjärjestyksessä tai suuruus järjestyksessä.
 ~~~~Sql
 SELECT * FROM 'player_info' ORDER BY 'email';
 ~~~~
